@@ -1,17 +1,22 @@
-# peblo_story_buddy
+# Peblo Story Buddy
 
-A new Flutter project.
+A Flutter storytelling app for children.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+* Read-aloud story using Flutter TTS
+* Interactive quiz after story completion
+* Confetti celebration for correct answers
+* Kid-friendly UI
+* Data-driven story and quiz structure
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter
+* Dart
+* flutter_tts
+* confetti
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+
+Sanchita Das
